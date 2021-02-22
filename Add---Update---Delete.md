@@ -8,12 +8,12 @@ To **add** items use the **add()** function:
 
 To **update** items use the **update()** function:
 
-    ords.use('project').update({name: 'all the same'}, [ids]); //gives all the projects the same name, or only changes the names for the id(s) given
+    ords.use('project').update({name: 'all the same'}, [ids]);
 
 _*see the statement section how to combine the update function with the "QueryBuilder"._
 
 To **remove** items use the **remove()** function:
 
-    ords.use('project').remove([ids]); // removes all the projects, or removes the ids given
+    ords.use('project').remove([ids]);
 _*see the statement section how to combine the remove function with the "QueryBuilder"._
 
