@@ -1,4 +1,4 @@
-Roms enables you to retrieve its data statically as well as an observable. 
+Roms enables you to retrieve its data statically as well as an observable. The data returned will always be objects of the class provided in the "ModelConfig".
 
 For example, to retrieve a specific "project" as an observable we have to subscribe to the **find()** function:
     
