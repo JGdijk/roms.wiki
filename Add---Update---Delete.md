@@ -8,7 +8,7 @@ To **add** items use the **add()** function:
 
 To **update** items use the **update()** function:
 
-    ords.use('project').update({name: 'all the same'}, [ids]);
+    ords.use('project').update({name: 'updated_name'}, [ids]);
 
 To **remove** items use the **remove()** function:
 
