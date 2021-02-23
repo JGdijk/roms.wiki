@@ -4,7 +4,7 @@
 
 **Usage**
 
-* [Add Update Delete](https://github.com/JGdijk/roms/wiki/Add---Update---Delete)
+* [Add Update Delete](https://github.com/JGdijk/roms/wiki/Add---Update---Remove)
 * [Retrieving data](https://github.com/JGdijk/roms/wiki/Retrieving-data)
 * [Query statements](https://github.com/JGdijk/roms/wiki/Query-statements)
 * [The model](https://github.com/JGdijk/roms/wiki/The-model)
