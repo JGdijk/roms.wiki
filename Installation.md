@@ -2,7 +2,7 @@ To install this library, run:
 
     $ npm install roms
 
-To import it to your project:
+Then import it to your project:
 
     const roms = new Roms();
 _Until a future fix, multiple instances of roms might lead to unexpected behavior._
