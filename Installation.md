@@ -12,7 +12,7 @@ To get started with roms you first need to create a model, we make a "Project" m
     export class Project extends Model {
     }
 
-Until we will support decorators, a "ModelConfig" needs to be made along side the model:
+Until we will support decorators, a "ModelConfig" needs to be made alongside the model:
 
     export const ProjectModelConfig = {
         name: 'project',
