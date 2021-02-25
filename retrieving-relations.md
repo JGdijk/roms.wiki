@@ -1,0 +1,1 @@
+Currently there are two ways to get access to a models relation. 
