@@ -34,4 +34,4 @@ We then add both configs to the roms instance to finish the setup:
         ProjectModelConfig
     ]);
 
-Currently roms support hasMany and hasOne relations.
+Currently roms support hasMany and hasOne relations. The constructor of both classes expect the name of the corresponding name of the model as given in its ModelConfig.
