@@ -11,3 +11,5 @@
 * [Hold and Continue](https://github.com/JGdijk/roms/wiki/hold-and-continue)
 
 **Relations**
+
+* [Setup](https://github.com/JGdijk/roms/wiki/relation-setup)
