@@ -6,11 +6,14 @@ The first two statements are the **where()** and **orWhere()** functions. For ex
 
 And to find all the projects with the name 'project_1' OR 'project_2':
 
-    roms.use('project').where('name', '===', 'project_1').orWhere('name', '=', 'project_2').get().subscribe(...)
+    roms.use('project')
+        .where('name', '===', 'project_1')
+        .orWhere('name', '===', 'project_2')
+        .get().subscribe(...)
 
-The available operators for those functions are **'==', '===', '!=', '!==', '<', '>', '<=' '>='**.
+The available operators for these functions are **'==', '===', '!=', '!==', '<', '>', '<=' '>='**.
 
-If you use the operator '=', or don't provide one at all (thus only have two parameters), the statement defaults to '==='.
+If you use the operator '=', or don't provide one at all (thus only have two parameters), the operator defaults to '==='.
 
     roms.use('project').where('name', 'project_1').get().subscribe(...) // equals the first example
 
@@ -24,20 +27,9 @@ Both of these functions also accept a callback function as the first parameter i
             // further bundled statements here
         })
         .get().subscribe(...)
+   
 
-
-
-
-For example, if we were looking for all projects with the name 'project_1', then we use the where() function:
-
-    
-
-The following statements are available:
-
-    .where('key', 'operator', 'value') 
-    .orWhere('key', 'operator', 'value')
-
-    
+The following other statements are available:
 
     .whereBetween('key', 'low', 'high')
     .whereNotBetween('key', 'low', 'high')
