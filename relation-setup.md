@@ -26,6 +26,8 @@ Next we have to add the relation to the project model.
         ]
     }
 
+When adding relations, the key will determine on which key of the model the relation will be put. So in this case Project.tasks will be used for the projects task relation.
+
 We then add both configs to the roms instance to finish the setup:
 
     const roms = new Roms();
