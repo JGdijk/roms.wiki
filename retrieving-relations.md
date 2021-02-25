@@ -15,3 +15,5 @@ Another benefit of using the with() function is that it accepts a callback as se
              callback.orderBy(...)
         })
         .get().subscribe(...)
+
+This enables you to make very complex statements, and its data will automatically be updated.
