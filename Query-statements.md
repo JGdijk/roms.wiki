@@ -42,7 +42,7 @@ The following other where-statements are available:
     
 Finally, if you wish to order the data you can use the orderBy() function:
 
-    roms.use('project').orderBy('name', 'asc')
+    roms.use('project').orderBy('name', 'asc').get.subscribe(...)
 
 The second parameter should be either 'asc' or 'desc', or will default on 'asc' when empty.
     
