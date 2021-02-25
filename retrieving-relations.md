@@ -16,4 +16,4 @@ Another benefit of using the with() function is that it accepts a callback as se
         })
         .get().subscribe(...)
 
-This enables you to make very complex statements, and its data will automatically be updated.
+This enables you to make complex statements, and its data will automatically be updated.
