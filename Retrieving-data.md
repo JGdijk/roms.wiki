@@ -12,9 +12,9 @@ When using the observable way the observable will be triggered every time a chan
 
 The following functions are available (they all have their static variant):
 
-    find(id)
-    findMany([ids])
-    get()
-    first([ids])
+    .find(id)
+    .findMany([ids])
+    .get()
+    .first([ids])
 
 Depending on the function you use, if the query couldn't find any matching data, it will either return NULL or an empty array []
