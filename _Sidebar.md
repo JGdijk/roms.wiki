@@ -13,4 +13,5 @@
 **Relations**
 
 * [Setup](https://github.com/JGdijk/roms/wiki/relation-setup)
+* [Relation data](https://github.com/JGdijk/roms/wiki/relation-data)
 * [Retrieving relations](https://github.com/JGdijk/roms/wiki/retrieving-relations)
