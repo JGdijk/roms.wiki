@@ -8,11 +8,11 @@ To **add** items use the **add()** function:
 
 To **update** items use the **update()** function:
 
-    ords.use('project').update({name: 'updated_name'}, [ids]);
+    roms.use('project').update({name: 'updated_name'}, [ids]);
 
 To **remove** items use the **remove()** function:
 
-    ords.use('project').remove([ids]);
+    roms.use('project').remove([ids]);
 
 
 _*see the statement section how to combine the update and remove functions with the "QueryBuilder"._
