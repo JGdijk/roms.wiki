@@ -1,4 +1,4 @@
-To specify what data you want to query, you can use the different where-statements. On of the strenghs of roms is that it will always check those where statements after each mutation of its data.
+To specify what data you want to query, you can use the different where-statements. One of the strenghs of roms is that it will always check those where statements after each mutation of its data.
 
 The first two statements are the **where()** and **orWhere()** functions. For example, to find all the projects with the name 'project_1', we would write:
 
